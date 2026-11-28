@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dx4n7s73478ri"]
+
+[ext_resource type="Script" uid="uid://bogb4pdutnv3u" path="res://world/main.gd" id="1_gjxf3"]
+[ext_resource type="PackedScene" uid="uid://c5kpp658u2on5" path="res://entities/cat/Cat.tscn" id="2_hyim0"]
+[ext_resource type="PackedScene" uid="uid://x66fm05u7p0b" path="res://ui/upgrade_panel.tscn" id="3_4f7fj"]
+
+[node name="Main" type="Node2D" unique_id=1657186185]
+script = ExtResource("1_gjxf3")
+
+[node name="HousePlaceholder" type="ColorRect" parent="." unique_id=300199945]
+offset_left = 40.0
+offset_top = 100.0
+offset_right = 180.0
+offset_bottom = 240.0
+color = Color(0.24769646, 0.13123792, 0.0129577005, 1)
+
+[node name="PierPlaceholder" type="ColorRect" parent="." unique_id=1682301325]
+offset_left = 180.0
+offset_top = 200.0
+offset_right = 400.0
+offset_bottom = 240.0
+color = Color(0.13342512, 0.16525236, 0.41219088, 1)
+
+[node name="DoorPoint" type="Marker2D" parent="." unique_id=693981262]
+position = Vector2(130, 200)
+
+[node name="FishingPoint" type="Marker2D" parent="." unique_id=1837415279]
+position = Vector2(370, 200)
+
+[node name="Cat" parent="." unique_id=1264323528 node_paths=PackedStringArray("door_point", "fishing_point") instance=ExtResource("2_hyim0")]
+door_point = NodePath("../DoorPoint")
+fishing_point = NodePath("../FishingPoint")
+
+[node name="UpgradePanel" parent="." unique_id=597582747 instance=ExtResource("3_4f7fj")]
+visible = false

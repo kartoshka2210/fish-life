@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c5kpp658u2on5"]
+
+[ext_resource type="Script" uid="uid://cldmmoouslgyp" path="res://entities/cat/cat.gd" id="1_aop8v"]
+[ext_resource type="Script" uid="uid://bi3otrsqkq2wk" path="res://entities/cat/states/state_machine.gd" id="2_p6wvg"]
+[ext_resource type="Script" uid="uid://by3esjf2q04um" path="res://entities/cat/states/idle_in_house.gd" id="3_c64y4"]
+[ext_resource type="Script" uid="uid://bvpnxgtrf1udm" path="res://entities/cat/states/walk_to_pier.gd" id="4_823un"]
+[ext_resource type="Script" uid="uid://cuerxis028eut" path="res://entities/cat/states/fishing.gd" id="5_xgaq0"]
+[ext_resource type="Script" uid="uid://ciqku61ih4sir" path="res://entities/cat/states/walk_to_house.gd" id="6_xjxtn"]
+
+[node name="Cat" type="Node2D" unique_id=1264323528]
+script = ExtResource("1_aop8v")
+
+[node name="Visual" type="ColorRect" parent="." unique_id=152431969]
+offset_left = -14.0
+offset_top = -36.0
+offset_right = 14.0
+color = Color(0.7172612, 0.3284095, 0.016120143, 1)
+
+[node name="StateMachine" type="Node" parent="." unique_id=2036076091 node_paths=PackedStringArray("initial_state")]
+script = ExtResource("2_p6wvg")
+initial_state = NodePath("IdleInHouse")
+
+[node name="IdleInHouse" type="Node" parent="StateMachine" unique_id=1064917769]
+script = ExtResource("3_c64y4")
+
+[node name="WalkToPier" type="Node" parent="StateMachine" unique_id=2003607855]
+script = ExtResource("4_823un")
+
+[node name="Fishing" type="Node" parent="StateMachine" unique_id=40681424]
+script = ExtResource("5_xgaq0")
+
+[node name="WalkToHouse" type="Node" parent="StateMachine" unique_id=643332761]
+script = ExtResource("6_xjxtn")

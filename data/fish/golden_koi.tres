@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishData" format=3 uid="uid://b0su4emftdonl"]
+
+[ext_resource type="Script" uid="uid://b3g8rq4nalhuu" path="res://data/schemas/fish_data.gd" id="1_k5s5v"]
+
+[resource]
+script = ExtResource("1_k5s5v")
+id = "perch"
+display_name = "Окунь"
+base_price = 12
+rarity = 1
+drop_weight = 30.0
+metadata/_custom_type_script = "uid://b3g8rq4nalhuu"

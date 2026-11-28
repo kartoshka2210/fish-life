@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FishData" format=3 uid="uid://cs3fodycry81x"]
+
+[ext_resource type="Script" uid="uid://b3g8rq4nalhuu" path="res://data/schemas/fish_data.gd" id="1_r86lb"]
+
+[resource]
+script = ExtResource("1_r86lb")
+id = "golden_koi"
+display_name = "Золотой карп"
+base_price = 50
+rarity = 2
+min_rod_level = 2
+metadata/_custom_type_script = "uid://b3g8rq4nalhuu"
